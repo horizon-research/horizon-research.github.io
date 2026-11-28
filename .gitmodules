@@ -25,3 +25,6 @@
 [submodule "docs/iqa"]
 	path = docs/iqa
 	url = https://github.com/zhaosheng-thu/iqa_web.git
+[submodule "docs/hoopoe"]
+	path = docs/hoopoe
+	url = https://github.com/Myocardinal/HoOPOE-Website.git
