@@ -14,7 +14,7 @@ topics:
 - visual_computing_systems
 - human_perception
 url_source: https://dl.acm.org/doi/pdf/10.1145/3829340.3842281
-talk_source: 
+talk_source: https://docs.google.com/presentation/d/1jrsyOEuEb7OSCGMPJ-NdLEI39LALf8iC
 supp_source: https://dl.acm.org/doi/suppl/10.1145/3829340.3842281/suppl_file/SA_26_ControlGS_Supplementary.pdf
 website_source: https://horizon-lab.org/controlgs/
 journ: SIGGRAPH Asia
