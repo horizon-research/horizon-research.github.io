@@ -14,7 +14,7 @@ topics:
 - visual_computing_systems
 url_source: https://horizon-lab.org/pubs/oe25.pdf
 supp_source: https://horizon-lab.org/pubs/oe25-supp.pdf
-journ: Optical Express
+journ: Optics Express
 year: 2025
 contrib: Work (Co-)Led by Horizon Lab
 image: featured.png
