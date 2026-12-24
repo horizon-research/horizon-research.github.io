@@ -1,0 +1,23 @@
+---
+title: "PercepTune: Human-Perception-Guided Code Search for Graphics Programming"
+author:
+- Ethan Chen
+- Frank Yang
+- Jiwon Chang
+- Alexandre Chapiro
+- Yuhao Zhu
+categories:
+- Show All
+- Work (Co-)Led by Horizon Lab
+topics:
+- human_perception
+- visual_computing_systems
+url_source: https://horizon-lab.org/pubs/perceptune.pdf
+talk_source:
+code_source:
+website_source:
+journ: Preprint
+year: 2026
+image: featured.png
+pub_number: 113
+---
